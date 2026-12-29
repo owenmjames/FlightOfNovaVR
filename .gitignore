@@ -1,0 +1,17 @@
+# This workspace also contains the retired OpenVR project, local test logs,
+# game files, SDK binaries and backups. Track the maintained sources only.
+/*
+!/.gitignore
+!/.github/
+!/ROADMAP.md
+!/OpenXR/
+!/Compatibility/
+/OpenXR/*
+!/OpenXR/*.cs
+!/OpenXR/*.c
+!/OpenXR/*.def
+!/OpenXR/*.sh
+!/OpenXR/package.py
+!/OpenXR/README.md
+/Compatibility/*
+!/Compatibility/RadianceCompatibility.cs
